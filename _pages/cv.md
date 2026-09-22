@@ -31,6 +31,10 @@ redirect_from:
         <h2>Publications</h2>
         <div class="cv-block__content cv-publications">
           <article>
+            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2609.10715">NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction</a></strong><time>Technical Report · 2026</time></div>
+            <p>The Intern-NCP Team, Shanghai AI Laboratory &amp; LUMIA Lab, Shanghai Jiao Tong University</p>
+          </article>
+          <article>
             <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2608.13505">Intern-S2-Preview: Scientific Agentic Foundation Model</a></strong><time>Technical Report · 2026</time></div>
             <p>Intern-S2-Preview Team, Shanghai AI Laboratory</p>
           </article>

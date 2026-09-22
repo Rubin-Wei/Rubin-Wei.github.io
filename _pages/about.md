@@ -72,6 +72,7 @@ redirect_from:
     </header>
     <div class="news-list news-list--selected">
       <article class="news-list__opportunity"><time>Open</time><p>I am currently seeking <em>research internship opportunities</em> with <strong>foundation model teams</strong>, especially in pretraining.</p></article>
+      <article><time>2026.09</time><p><em>NCP-ArchPreview</em> technical report released.</p></article>
       <article><time>2026.08</time><p><em>Intern-S2-Preview</em> technical report released.</p></article>
       <article><time>2026.07</time><p><em>Memory Decoder at Scale</em> released.</p></article>
       <article><time>2026.07</time><p><em>MemSFT</em> released.</p></article>
@@ -89,6 +90,24 @@ redirect_from:
 
     <div class="project-list" id="publications">
       <h3 class="publication-year">2026</h3>
+      <article class="project-card project-card--ncp">
+        <a class="project-card__visual" href="https://arxiv.org/abs/2609.10715" aria-label="Read NCP-ArchPreview on arXiv">
+          <span class="project-card__badge project-card__badge--report">Technical Report · 2026</span>
+          <img src="{{ '/images/publications/ncp-archpreview-overview.png' | relative_url }}" alt="Overview of the NCP-ArchPreview architecture" loading="lazy">
+        </a>
+        <div class="project-card__copy">
+          <h3>NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction</h3>
+          <p class="project-card__authors">The Intern-NCP Team, Shanghai AI Laboratory &amp; LUMIA Lab, Shanghai Jiao Tong University</p>
+          <p class="project-card__venue">Technical Report, 2026</p>
+          <div class="project-card__links">
+            <a class="project-link project-link--paper" href="https://arxiv.org/abs/2609.10715">arXiv</a>
+            <a class="project-link project-link--hf" href="https://huggingface.co/collections/ArchSpace-Collection/ncp-archpreview">Hugging Face</a>
+            <a class="project-link project-link--code" href="https://github.com/InternLM/lmdeploy">LMDeploy</a>
+            <a class="project-link project-link--code" href="https://github.com/LUMIA-Group/ncp_olmo_eval">Evaluation Code</a>
+          </div>
+        </div>
+      </article>
+
       <article class="project-card project-card--intern">
         <a class="project-card__visual" href="https://arxiv.org/abs/2608.13505" aria-label="Read Intern-S2-Preview on arXiv">
           <span class="project-card__badge project-card__badge--report">Technical Report · 2026</span>
