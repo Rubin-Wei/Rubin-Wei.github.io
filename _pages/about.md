@@ -21,7 +21,7 @@ redirect_from:
 
     <div class="rubin-hero__copy">
       <p class="rubin-hero__lead">
-        I’m a first-year Ph.D student in Computer Science at the
+        I’m a second-year Ph.D student in Computer Science at the
         <a href="https://soai.sjtu.edu.cn/">School of Artificial Intelligence, Shanghai Jiao Tong University (SJTU)</a>,
         advised by Prof. <a href="https://hantek.github.io/">Zhouhan Lin</a> in the
         <a href="https://github.com/LUMIA-Group">Language Understanding and Machine Intelligence Algorithms (LUMIA) Group</a>.
