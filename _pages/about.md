@@ -72,6 +72,9 @@ redirect_from:
     </header>
     <div class="news-list news-list--selected">
       <article class="news-list__opportunity"><time>Open</time><p>I am currently seeking <em>research internship opportunities</em> with <strong>foundation model teams</strong>, especially in pretraining.</p></article>
+      <article><time>2026.10</time><p><em>Mixture-of-Memories</em> released on <strong>arXiv</strong>.</p></article>
+      <article><time>2026.10</time><p><em>Deep Fusion Memory</em> released on <strong>arXiv</strong>.</p></article>
+      <article><time>2026.10</time><p><em>HABIT-Bench</em> released on <strong>arXiv</strong>.</p></article>
       <article><time>2026.09</time><p><em>NCP-ArchPreview</em> technical report released.</p></article>
       <article><time>2026.08</time><p><em>Intern-S2-Preview</em> technical report released.</p></article>
       <article><time>2026.07</time><p><em>Memory Decoder at Scale</em> released.</p></article>
@@ -90,6 +93,52 @@ redirect_from:
 
     <div class="project-list" id="publications">
       <h3 class="publication-year">2026</h3>
+      <article class="project-card project-card--mom">
+        <a class="project-card__visual" href="https://arxiv.org/abs/2610.25425" aria-label="Read Mixture-of-Memories on arXiv">
+          <span class="project-card__badge project-card__badge--preprint">arXiv · 2026</span>
+          <img src="{{ '/images/publications/mixture-of-memories-overview.png' | relative_url }}" alt="Overview of the Mixture-of-Memories architecture" loading="lazy">
+        </a>
+        <div class="project-card__copy">
+          <h3>Mixture-of-Memories: Low-Overhead Language Modeling with Modular Knowledge Injection</h3>
+          <p class="project-card__authors">Yifan Lu, <strong>Rubin Wei</strong>, Ziyun Zou, Junhong Liang, Haolin Yang, Xinlin Zhuang, Abhijit Das, Adinath Madhavrao Dukre, Shadab Khan, Zhouhan Lin, Imran Razzak</p>
+          <p class="project-card__venue">arXiv preprint, 2026</p>
+          <div class="project-card__links">
+            <a class="project-link project-link--paper" href="https://arxiv.org/abs/2610.25425">arXiv</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--dfm">
+        <a class="project-card__visual" href="https://arxiv.org/abs/2610.25100" aria-label="Read Deep Fusion Memory on arXiv">
+          <span class="project-card__badge project-card__badge--preprint">arXiv · 2026</span>
+          <img src="{{ '/images/publications/deep-fusion-memory-overview.png' | relative_url }}" alt="Overview of the Deep Fusion Memory architecture" loading="lazy">
+        </a>
+        <div class="project-card__copy">
+          <h3>Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models</h3>
+          <p class="project-card__authors"><strong><a href="https://openreview.net/profile?id=~Rubin_Wei1">Rubin Wei</a></strong><sup>1</sup>, <a href="https://openreview.net/profile?id=~Siyuan_Sun3">Siyuan Sun</a><sup>2</sup>, <a href="https://openreview.net/profile?id=~Hao_Sun51">Hao Sun</a><sup>3</sup>, <a href="https://openreview.net/profile?id=~Yuliang_Liu5">Yuliang Liu</a><sup>4</sup>, <a href="https://openreview.net/profile?id=~Xiang_Shi9">Xiang Shi</a><sup>5</sup>, <a href="https://openreview.net/profile?id=~Jiarui_Wang10">Jiarui Wang</a><sup>1</sup>, <a href="https://openreview.net/profile?id=~Junming_Zhang2">Junming Zhang</a><sup>1</sup>, <a href="https://openreview.net/profile?id=~Zhouhan_Lin1">Zhouhan Lin</a><sup>1</sup></p>
+          <p class="project-card__venue">arXiv preprint, 2026</p>
+          <div class="project-card__links">
+            <a class="project-link project-link--paper" href="https://arxiv.org/abs/2610.25100">arXiv</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--habit">
+        <a class="project-card__visual" href="https://arxiv.org/abs/2610.24520" aria-label="Read HABIT-Bench on arXiv">
+          <span class="project-card__badge project-card__badge--preprint">arXiv · 2026</span>
+          <img src="{{ '/images/publications/habit-bench-overview.png' | relative_url }}" alt="Overview of the HABIT-Bench framework" loading="lazy">
+        </a>
+        <div class="project-card__copy">
+          <h3>HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory</h3>
+          <p class="project-card__authors">Junming Zhang, <strong>Rubin Wei</strong>, Xu Cheng, Hao Sun, Jiarui Wang, Ruoxi Cheng, Xiquan Wang, Peisong Wu, Mingsong Chen, Zhouhan Lin</p>
+          <p class="project-card__venue">arXiv preprint, 2026</p>
+          <div class="project-card__links">
+            <a class="project-link project-link--paper" href="https://arxiv.org/abs/2610.24520">arXiv</a>
+            <a class="project-link project-link--hf" href="https://huggingface.co/datasets/hollyming/HABIT-Bench">Hugging Face</a>
+          </div>
+        </div>
+      </article>
+
       <article class="project-card project-card--ncp">
         <a class="project-card__visual" href="https://arxiv.org/abs/2609.10715" aria-label="Read NCP-ArchPreview on arXiv">
           <span class="project-card__badge project-card__badge--report">Technical Report · 2026</span>
