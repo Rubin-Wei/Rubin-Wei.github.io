@@ -31,6 +31,14 @@ redirect_from:
         <h2>Publications</h2>
         <div class="cv-block__content cv-publications">
           <article>
+            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2607.27919">Memory Decoder at Scale: A Pretrained, Parametric Long-Term Memory</a></strong><time>ICLR 2027</time></div>
+            <p><strong>Rubin Wei</strong>, Jiaqi Cao, Jiarui Wang, Junming Zhang, Qipeng Guo, Bowen Zhou, Zhouhan Lin</p>
+          </article>
+          <article>
+            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2610.24520">HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory</a></strong><time>ICLR 2027</time></div>
+            <p>Junming Zhang, <strong>Rubin Wei</strong>, Xu Cheng, Hao Sun, Jiarui Wang, Ruoxi Cheng, Xiquan Wang, Peisong Wu, Mingsong Chen, Zhouhan Lin</p>
+          </article>
+          <article>
             <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2610.25425">Mixture-of-Memories: Low-Overhead Language Modeling with Modular Knowledge Injection</a></strong><time>arXiv · 2026</time></div>
             <p>Yifan Lu, <strong>Rubin Wei</strong>, Ziyun Zou, Junhong Liang, Haolin Yang, Xinlin Zhuang, Abhijit Das, Adinath Madhavrao Dukre, Shadab Khan, Zhouhan Lin, Imran Razzak</p>
           </article>
@@ -39,20 +47,12 @@ redirect_from:
             <p><strong><a href="https://openreview.net/profile?id=~Rubin_Wei1">Rubin Wei</a></strong><sup>1</sup>, <a href="https://openreview.net/profile?id=~Siyuan_Sun3">Siyuan Sun</a><sup>2</sup>, <a href="https://openreview.net/profile?id=~Hao_Sun51">Hao Sun</a><sup>3</sup>, <a href="https://openreview.net/profile?id=~Yuliang_Liu5">Yuliang Liu</a><sup>4</sup>, <a href="https://openreview.net/profile?id=~Xiang_Shi9">Xiang Shi</a><sup>5</sup>, <a href="https://openreview.net/profile?id=~Jiarui_Wang10">Jiarui Wang</a><sup>1</sup>, <a href="https://openreview.net/profile?id=~Junming_Zhang2">Junming Zhang</a><sup>1</sup>, <a href="https://openreview.net/profile?id=~Zhouhan_Lin1">Zhouhan Lin</a><sup>1</sup></p>
           </article>
           <article>
-            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2610.24520">HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory</a></strong><time>arXiv · 2026</time></div>
-            <p>Junming Zhang, <strong>Rubin Wei</strong>, Xu Cheng, Hao Sun, Jiarui Wang, Ruoxi Cheng, Xiquan Wang, Peisong Wu, Mingsong Chen, Zhouhan Lin</p>
-          </article>
-          <article>
             <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2609.10715">NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction</a></strong><time>Technical Report · 2026</time></div>
             <p>The Intern-NCP Team, Shanghai AI Laboratory &amp; LUMIA Lab, Shanghai Jiao Tong University</p>
           </article>
           <article>
             <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2608.13505">Intern-S2-Preview: Scientific Agentic Foundation Model</a></strong><time>Technical Report · 2026</time></div>
             <p>Intern-S2-Preview Team, Shanghai AI Laboratory</p>
-          </article>
-          <article>
-            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2607.27919">Memory Decoder at Scale: A Pretrained, Parametric Long-Term Memory</a></strong><time>Preprint · 2026</time></div>
-            <p><strong>Rubin Wei</strong>, Jiaqi Cao, Jiarui Wang, Junming Zhang, Qipeng Guo, Bowen Zhou, Zhouhan Lin</p>
           </article>
           <article>
             <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2607.25614">MemSFT: Mitigating Alignment Tax with an External Parametric Memory</a></strong><time>Preprint · 2026</time></div>

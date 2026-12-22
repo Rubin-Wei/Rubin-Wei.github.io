@@ -72,6 +72,7 @@ redirect_from:
     </header>
     <div class="news-list news-list--selected">
       <article class="news-list__opportunity"><time>Open</time><p>I am currently seeking <em>research internship opportunities</em> with <strong>foundation model teams</strong>, especially in pretraining.</p></article>
+      <article><time>2026.12</time><p><em>Memory Decoder at Scale</em> and <em>HABIT-Bench</em> were accepted to <strong>ICLR 2027</strong>.</p></article>
       <article><time>2026.10</time><p><em>Mixture-of-Memories</em> released on <strong>arXiv</strong>.</p></article>
       <article><time>2026.10</time><p><em>Deep Fusion Memory</em> released on <strong>arXiv</strong>.</p></article>
       <article><time>2026.10</time><p><em>HABIT-Bench</em> released on <strong>arXiv</strong>.</p></article>
@@ -92,6 +93,41 @@ redirect_from:
     <p class="all-publications">All publications on <a href="https://scholar.google.com/citations?user=ryJdVf4AAAAJ&amp;hl=en">Google Scholar</a>.</p>
 
     <div class="project-list" id="publications">
+      <h3 class="publication-year">2027</h3>
+      <article class="project-card project-card--scale">
+        <a class="project-card__visual" href="https://rubin-wei.github.io/memory-decoder-at-scale/" aria-label="Open the Memory Decoder at Scale project page">
+          <span class="project-card__badge project-card__badge--iclr">ICLR 2027</span>
+          <img src="{{ '/images/publications/memory-decoder-scale-overview.png' | relative_url }}" alt="Training and inference overview for Memory Decoder at Scale" loading="lazy">
+        </a>
+        <div class="project-card__copy">
+          <h3>Memory Decoder at Scale: A Pretrained, Parametric Long-Term Memory</h3>
+          <p class="project-card__authors"><strong>Rubin Wei</strong>, Jiaqi Cao, Jiarui Wang, Junming Zhang, Qipeng Guo, Bowen Zhou, Zhouhan Lin</p>
+          <p class="project-card__venue">International Conference on Learning Representations (ICLR), 2027</p>
+          <div class="project-card__links">
+            <a class="project-link project-link--paper" href="https://arxiv.org/abs/2607.27919">arXiv</a>
+            <a class="project-link project-link--code" href="https://github.com/LUMIA-Group/MemoryDecoder-at-Scale">Code</a>
+            <a class="project-link project-link--hf" href="https://huggingface.co/collections/Rubin-Wei/memorydecoder-at-scale">Hugging Face</a>
+            <a class="project-link project-link--web" href="https://rubin-wei.github.io/memory-decoder-at-scale/">Webpage</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--habit">
+        <a class="project-card__visual" href="https://arxiv.org/abs/2610.24520" aria-label="Read HABIT-Bench on arXiv">
+          <span class="project-card__badge project-card__badge--iclr">ICLR 2027</span>
+          <img src="{{ '/images/publications/habit-bench-overview.png' | relative_url }}" alt="Overview of the HABIT-Bench framework" loading="lazy">
+        </a>
+        <div class="project-card__copy">
+          <h3>HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory</h3>
+          <p class="project-card__authors">Junming Zhang, <strong>Rubin Wei</strong>, Xu Cheng, Hao Sun, Jiarui Wang, Ruoxi Cheng, Xiquan Wang, Peisong Wu, Mingsong Chen, Zhouhan Lin</p>
+          <p class="project-card__venue">International Conference on Learning Representations (ICLR), 2027</p>
+          <div class="project-card__links">
+            <a class="project-link project-link--paper" href="https://arxiv.org/abs/2610.24520">arXiv</a>
+            <a class="project-link project-link--hf" href="https://huggingface.co/datasets/hollyming/HABIT-Bench">Hugging Face</a>
+          </div>
+        </div>
+      </article>
+
       <h3 class="publication-year">2026</h3>
       <article class="project-card project-card--mom">
         <a class="project-card__visual" href="https://arxiv.org/abs/2610.25425" aria-label="Read Mixture-of-Memories on arXiv">
@@ -119,22 +155,6 @@ redirect_from:
           <p class="project-card__venue">arXiv preprint, 2026</p>
           <div class="project-card__links">
             <a class="project-link project-link--paper" href="https://arxiv.org/abs/2610.25100">arXiv</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card project-card--habit">
-        <a class="project-card__visual" href="https://arxiv.org/abs/2610.24520" aria-label="Read HABIT-Bench on arXiv">
-          <span class="project-card__badge project-card__badge--preprint">arXiv · 2026</span>
-          <img src="{{ '/images/publications/habit-bench-overview.png' | relative_url }}" alt="Overview of the HABIT-Bench framework" loading="lazy">
-        </a>
-        <div class="project-card__copy">
-          <h3>HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory</h3>
-          <p class="project-card__authors">Junming Zhang, <strong>Rubin Wei</strong>, Xu Cheng, Hao Sun, Jiarui Wang, Ruoxi Cheng, Xiquan Wang, Peisong Wu, Mingsong Chen, Zhouhan Lin</p>
-          <p class="project-card__venue">arXiv preprint, 2026</p>
-          <div class="project-card__links">
-            <a class="project-link project-link--paper" href="https://arxiv.org/abs/2610.24520">arXiv</a>
-            <a class="project-link project-link--hf" href="https://huggingface.co/datasets/hollyming/HABIT-Bench">Hugging Face</a>
           </div>
         </div>
       </article>
@@ -169,24 +189,6 @@ redirect_from:
           <div class="project-card__links">
             <a class="project-link project-link--paper" href="https://arxiv.org/abs/2608.13505">arXiv</a>
             <a class="project-link project-link--hf" href="https://huggingface.co/internlm/Intern-S2-Preview">Hugging Face</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card project-card--scale">
-        <a class="project-card__visual" href="https://rubin-wei.github.io/memory-decoder-at-scale/" aria-label="Open the Memory Decoder at Scale project page">
-          <span class="project-card__badge project-card__badge--preprint">Preprint · 2026</span>
-          <img src="{{ '/images/publications/memory-decoder-scale-overview.png' | relative_url }}" alt="Training and inference overview for Memory Decoder at Scale" loading="lazy">
-        </a>
-        <div class="project-card__copy">
-          <h3>Memory Decoder at Scale: A Pretrained, Parametric Long-Term Memory</h3>
-          <p class="project-card__authors"><strong>Rubin Wei</strong>, Jiaqi Cao, Jiarui Wang, Junming Zhang, Qipeng Guo, Bowen Zhou, Zhouhan Lin</p>
-          <p class="project-card__venue">Preprint, 2026</p>
-          <div class="project-card__links">
-            <a class="project-link project-link--paper" href="https://arxiv.org/abs/2607.27919">arXiv</a>
-            <a class="project-link project-link--code" href="https://github.com/LUMIA-Group/MemoryDecoder-at-Scale">Code</a>
-            <a class="project-link project-link--hf" href="https://huggingface.co/collections/Rubin-Wei/memorydecoder-at-scale">Hugging Face</a>
-            <a class="project-link project-link--web" href="https://rubin-wei.github.io/memory-decoder-at-scale/">Webpage</a>
           </div>
         </div>
       </article>
