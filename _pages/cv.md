@@ -27,25 +27,9 @@ redirect_from:
         </div>
       </section>
 
-      <section class="cv-block cv-block--publications" id="cv-publications">
-        <h2>Publications</h2>
+      <section class="cv-block cv-block--publications" id="cv-technical-reports">
+        <h2>Technical Reports</h2>
         <div class="cv-block__content cv-publications">
-          <article>
-            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2607.27919">Memory Decoder at Scale: A Pretrained, Parametric Long-Term Memory</a></strong><time>ICLR 2027</time></div>
-            <p><strong>Rubin Wei</strong>, Jiaqi Cao, Jiarui Wang, Junming Zhang, Qipeng Guo, Bowen Zhou, Zhouhan Lin</p>
-          </article>
-          <article>
-            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2610.24520">HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory</a></strong><time>ICLR 2027</time></div>
-            <p>Junming Zhang, <strong>Rubin Wei</strong>, Xu Cheng, Hao Sun, Jiarui Wang, Ruoxi Cheng, Xiquan Wang, Peisong Wu, Mingsong Chen, Zhouhan Lin</p>
-          </article>
-          <article>
-            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2610.25425">Mixture-of-Memories: Low-Overhead Language Modeling with Modular Knowledge Injection</a></strong><time>arXiv · 2026</time></div>
-            <p>Yifan Lu, <strong>Rubin Wei</strong>, Ziyun Zou, Junhong Liang, Haolin Yang, Xinlin Zhuang, Abhijit Das, Adinath Madhavrao Dukre, Shadab Khan, Zhouhan Lin, Imran Razzak</p>
-          </article>
-          <article>
-            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2610.25100">Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models</a></strong><time>arXiv · 2026</time></div>
-            <p><strong><a href="https://openreview.net/profile?id=~Rubin_Wei1">Rubin Wei</a></strong><sup>1</sup>, <a href="https://openreview.net/profile?id=~Siyuan_Sun3">Siyuan Sun</a><sup>2</sup>, <a href="https://openreview.net/profile?id=~Hao_Sun51">Hao Sun</a><sup>3</sup>, <a href="https://openreview.net/profile?id=~Yuliang_Liu5">Yuliang Liu</a><sup>4</sup>, <a href="https://openreview.net/profile?id=~Xiang_Shi9">Xiang Shi</a><sup>5</sup>, <a href="https://openreview.net/profile?id=~Jiarui_Wang10">Jiarui Wang</a><sup>1</sup>, <a href="https://openreview.net/profile?id=~Junming_Zhang2">Junming Zhang</a><sup>1</sup>, <a href="https://openreview.net/profile?id=~Zhouhan_Lin1">Zhouhan Lin</a><sup>1</sup></p>
-          </article>
           <article>
             <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2609.10715">NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction</a></strong><time>Technical Report · 2026</time></div>
             <p>The Intern-NCP Team, Shanghai AI Laboratory &amp; LUMIA Lab, Shanghai Jiao Tong University</p>
@@ -54,13 +38,42 @@ redirect_from:
             <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2608.13505">Intern-S2-Preview: Scientific Agentic Foundation Model</a></strong><time>Technical Report · 2026</time></div>
             <p>Intern-S2-Preview Team, Shanghai AI Laboratory</p>
           </article>
+        </div>
+      </section>
+
+      <section class="cv-block cv-block--publications" id="cv-publications">
+        <h2>Publications</h2>
+        <div class="cv-block__content cv-publications">
+          <h3 class="publication-role">First Author</h3>
           <article>
-            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2607.25614">MemSFT: Mitigating Alignment Tax with an External Parametric Memory</a></strong><time>Preprint · 2026</time></div>
-            <p>Jiarui Wang*, Xiang Shi*, Jiaqi Cao, <strong>Rubin Wei</strong>, Xiquan Wang, Hao Sun, Jingzhi Wang, Zhiqi Yang, Qipeng Guo, Bowen Zhou, Zhouhan Lin</p>
+            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2607.27919">Memory Decoder at Scale: A Pretrained, Parametric Long-Term Memory</a></strong><time>ICLR 2027</time></div>
+            <p><strong>Rubin Wei</strong>, Jiaqi Cao, Jiarui Wang, Junming Zhang, Qipeng Guo, Bowen Zhou, Zhouhan Lin</p>
+          </article>
+          <article>
+            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2610.25100">Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models</a></strong><time>arXiv · 2026</time></div>
+            <p><strong><a href="https://openreview.net/profile?id=~Rubin_Wei1">Rubin Wei</a></strong><sup>1</sup>, <a href="https://openreview.net/profile?id=~Siyuan_Sun3">Siyuan Sun</a><sup>2</sup>, <a href="https://openreview.net/profile?id=~Hao_Sun51">Hao Sun</a><sup>3</sup>, <a href="https://openreview.net/profile?id=~Yuliang_Liu5">Yuliang Liu</a><sup>4</sup>, <a href="https://openreview.net/profile?id=~Xiang_Shi9">Xiang Shi</a><sup>5</sup>, <a href="https://openreview.net/profile?id=~Jiarui_Wang10">Jiarui Wang</a><sup>1</sup>, <a href="https://openreview.net/profile?id=~Junming_Zhang2">Junming Zhang</a><sup>1</sup>, <a href="https://openreview.net/profile?id=~Zhouhan_Lin1">Zhouhan Lin</a><sup>1</sup></p>
           </article>
           <article>
             <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2508.01832">MLP Memory: A Retriever-Pretrained Memory for Large Language Models</a></strong><time>ICLR 2026</time></div>
             <p><strong>Rubin Wei</strong>*, Jiaqi Cao*, Jiarui Wang, Jushi Kai, Qipeng Guo, Bowen Zhou, Zhouhan Lin</p>
+          </article>
+
+          <h3 class="publication-role">Co-author</h3>
+          <article>
+            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2610.24520">HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory</a></strong><time>ICLR 2027</time></div>
+            <p>Junming Zhang, <strong>Rubin Wei</strong>, Xu Cheng, Hao Sun, Jiarui Wang, Ruoxi Cheng, Xiquan Wang, Peisong Wu, Mingsong Chen, Zhouhan Lin</p>
+          </article>
+          <article>
+            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2611.17332">ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research</a></strong><time>arXiv · 2026</time></div>
+            <p>Jie Wang, Tong Zhu, Jiahao Kuang, Zhe Xu, Mowen Ruan, Yunkai Chai, Yuliang Liu, Dehong Zheng, <strong>Rubin Wei</strong>, Yu Cheng, Bowen Zhou, Tao Ji, Zhouhan Lin, Qi Zhang</p>
+          </article>
+          <article>
+            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2610.25425">Mixture-of-Memories: Low-Overhead Language Modeling with Modular Knowledge Injection</a></strong><time>arXiv · 2026</time></div>
+            <p>Yifan Lu, <strong>Rubin Wei</strong>, Ziyun Zou, Junhong Liang, Haolin Yang, Xinlin Zhuang, Abhijit Das, Adinath Madhavrao Dukre, Shadab Khan, Zhouhan Lin, Imran Razzak</p>
+          </article>
+          <article>
+            <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2607.25614">MemSFT: Mitigating Alignment Tax with an External Parametric Memory</a></strong><time>Preprint · 2026</time></div>
+            <p>Jiarui Wang*, Xiang Shi*, Jiaqi Cao, <strong>Rubin Wei</strong>, Xiquan Wang, Hao Sun, Jingzhi Wang, Zhiqi Yang, Qipeng Guo, Bowen Zhou, Zhouhan Lin</p>
           </article>
           <article>
             <div class="cv-entry__head"><strong><a href="https://arxiv.org/abs/2508.09874">Memory Decoder: A Pretrained, Plug-and-Play Memory for Large Language Models</a></strong><time>NeurIPS 2025</time></div>
